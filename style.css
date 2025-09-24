@@ -1,0 +1,12 @@
+
+* {margin:0; padding:0; box-sizing:border-box;}
+body {font-family: Arial, sans-serif; color:white; overflow-x:hidden; scroll-behavior: smooth; position: relative;}
+header {position: fixed; top:0; left:0; width:100%; background: rgba(0,0,0,0.6); padding:15px; text-align:center; font-size:22px; font-weight:bold; z-index:100;}
+section {min-height:100vh; padding:120px 20px; display:flex; flex-direction:column; justify-content:center; align-items:center; text-align:center; position: relative; z-index:1; /* background removed */}
+section h1, section h2 {font-family: 'Arial Black', sans-serif; text-shadow: 0 0 12px #ff99cc, 0 0 24px #66ccff;}
+ul {list-style:none;}
+ul li {margin:10px 0;}
+ul li a {text-decoration:none; color:#66ccff; transition: color 0.3s;}
+ul li a:hover {color:#ff99cc;}
+footer {background: rgba(0,0,0,0.7); text-align:center; padding:20px; border-radius:10px;}
+canvas#galaxyCanvas {position: fixed; top:0; left:0; width:100%; height:100%; z-index:0;}

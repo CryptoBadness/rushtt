@@ -1,0 +1,1 @@
+The 3D galaxy is generated dynamically with three.js. Sections are now fully transparent to see the galaxy.
